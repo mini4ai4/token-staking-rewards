@@ -1,0 +1,11 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Secrets — NEVER commit
+.env
+.env.*
+*.key
+*.pem
+keystore/
